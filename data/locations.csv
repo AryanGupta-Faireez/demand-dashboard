@@ -84,9 +84,9 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 150,Miami,Quantum on the Bay Condominium,US,698.0,1,Edgewater Polygon,ACTIVE
 8,Jersey City,One Ten,US,238.0,6,Hoboken Polygon,ACTIVE
 196,Miami,Flow Miami,US,444.0,,,INACTIVE
-52,Harrison,330 Angelo Cifelli,US,330.0,7,Harrison Polygon,ACTIVE
 91,Queens,Alta,US,467.0,15,Floating NY 1,ACTIVE
 131,Brooklyn,The Addison,US,271.0,12,Brooklyn Heights Polygon,ACTIVE
+52,Harrison,330 Angelo Cifelli,US,330.0,7,Harrison Polygon,ACTIVE
 121,Miami Beach,Flamingo Point Center Tower,US,513.0,13,Miami Beach Polygon,ACTIVE
 414,New York,2 Gold St,US,,9,Financial District Polygon,ACTIVE
 127,New York,220 East 72nd Street,US,152.0,16,Floating NY 2,ACTIVE
