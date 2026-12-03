@@ -60,6 +60,7 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 144,Harrison,Waters Edge,US,141.0,7,Harrison Polygon,ACTIVE
 392,New York,The Beckford,US,104.0,,,ACTIVE
 177,Jersey City,413 Summit,US,148.0,,,INACTIVE
+15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 133,Miami,2000 Biscayne,US,424.0,1,Edgewater Polygon,ACTIVE
 140,Miami Beach,Southgate Towers,US,498.0,13,Miami Beach Polygon,ACTIVE
 141,Key Biscayne,Biscayne SFR,US,400.0,2,The Ocean Club Polygon,INACTIVE
@@ -82,8 +83,8 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 186,Key Biscayne,100 Sunrise Drive,US,,2,The Ocean Club Polygon,INACTIVE
 39,New York,west-33rd-street-42-new-york,US,125.0,,,INACTIVE
 150,Miami,Quantum on the Bay Condominium,US,698.0,1,Edgewater Polygon,ACTIVE
-8,Jersey City,One Ten,US,238.0,6,Hoboken Polygon,ACTIVE
 196,Miami,Flow Miami,US,444.0,,,INACTIVE
+8,Jersey City,One Ten,US,238.0,6,Hoboken Polygon,ACTIVE
 91,Queens,Alta,US,467.0,15,Floating NY 1,ACTIVE
 131,Brooklyn,The Addison,US,271.0,12,Brooklyn Heights Polygon,ACTIVE
 52,Harrison,330 Angelo Cifelli,US,330.0,7,Harrison Polygon,ACTIVE
@@ -123,7 +124,6 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 49,Brooklyn,409 Eastern Parkway,US,200.0,,,INACTIVE
 57,Tel Aviv-Yafo,Bronze 3,IL,134.0,,,INACTIVE
 197,Miami,251 NE 20th St apt 3506,US,420.0,1,Edgewater Polygon,ACTIVE
-15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 135,Fair Lawn,Livana Fair Lawn,US,149.0,,,INACTIVE
 74,Miami,The Point at Coral Gables,US,237.0,,,INACTIVE
 63,Jersey City,Agnes,US,233.0,3,Floating Jersey,ACTIVE
