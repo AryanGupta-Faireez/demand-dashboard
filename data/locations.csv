@@ -67,6 +67,7 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 393,Harrison,River Park Townhomes,US,,7,Harrison Polygon,ACTIVE
 426,Brooklyn,Nevins Landing at Gowanus Wharf,US,,11,Boerum Hill Polygon,ACTIVE
 99,Jersey City,425 Summit,US,390.0,,,INACTIVE
+431,Jersey City,The Enclave,US,,6,Hoboken Polygon,ACTIVE
 203,Miami,Venetia Condominium,US,384.0,1,Edgewater Polygon,ACTIVE
 159,Key Biscayne,Governors Lodge Condo,US,33.0,2,The Ocean Club Polygon,INACTIVE
 182,Key Biscayne,121 Crandon Boulevard,US,,2,The Ocean Club Polygon,INACTIVE
