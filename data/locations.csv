@@ -35,13 +35,13 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 61,West Orange,Stonehill,US,420.0,8,Chatham / West Orange Polygon,ACTIVE
 1,Tel Aviv-Yafo,Azrieli TLV,IL,100.0,,,INACTIVE
 4,Tel Aviv-Yafo,Gindi 1,IL,385.0,,,INACTIVE
+114,New York,20 Broad Street,US,533.0,9,Financial District Polygon,ACTIVE
 7,Tel Aviv-Yafo,Gindi 2,IL,300.0,,,INACTIVE
 95,Brooklyn,416 Kent Avenue,US,252.0,10,Williamsburg Polygon,ACTIVE
 220,Miami,Bay Parc,US,,1,Edgewater Polygon,ACTIVE
 158,Key Biscayne,Bahiamar Condominium of Key,US,41.0,2,The Ocean Club Polygon,INACTIVE
 11,Tel Aviv-Yafo,Gindi 3,IL,300.0,,,INACTIVE
 60,Tel Aviv-Yafo,HaHehad,IL,70.0,,,INACTIVE
-114,New York,20 Broad Street,US,533.0,9,Financial District Polygon,ACTIVE
 249,New York,605 West 42nd Street,US,,4,Hell's Kitchen Polygon,ACTIVE
 157,Key Biscayne,Botanica at Key Colony,US,291.0,2,The Ocean Club Polygon,INACTIVE
 137,Tel Aviv-Yafo,Rothschild 80,IL,14.0,,,INACTIVE
