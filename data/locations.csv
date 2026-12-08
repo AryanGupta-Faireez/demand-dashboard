@@ -72,7 +72,6 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 117,New York,The Landon,US,371.0,4,Hell's Kitchen Polygon,ACTIVE
 194,New York,The Atelier Condo NYC,US,478.0,4,Hell's Kitchen Polygon,ACTIVE
 98,Jersey City,345 Baldwin Avenue,US,116.0,3,Floating Jersey,ACTIVE
-15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 176,Jersey City,75 Jordan ,US,35.0,,,INACTIVE
 42,Chatham,The Ivy,US,200.0,8,Chatham / West Orange Polygon,ACTIVE
 62,Jersey City,Le Leo,US,99.0,,,INACTIVE
@@ -108,6 +107,7 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 12,New York,50W34th,US,150.0,,,INACTIVE
 170,Key Biscayne,Towers of Key Biscayne,US,538.0,2,The Ocean Club Polygon,INACTIVE
 38,Hoboken,river-street-333-hoboken,US,200.0,,,INACTIVE
+15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 412,Miami Beach,910 West Avenue,US,,13,Miami Beach Polygon,ACTIVE
 40,New York,east-45th-street-45-new-york,US,125.0,,,INACTIVE
 155,Key Biscayne,Key Colony 1 Tidemark,US,282.0,2,The Ocean Club Polygon,INACTIVE
