@@ -31,7 +31,6 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 111,Brooklyn,Brooklyn Crossing,US,858.0,11,Boerum Hill Polygon,ACTIVE
 122,Miami Beach,Flamingo Point North Tower,US,367.0,13,Miami Beach Polygon,ACTIVE
 10,Jersey City,829 Garfield,US,110.0,3,Floating Jersey,ACTIVE
-15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 184,Key Biscayne,101 Sunrise Drive,US,,2,The Ocean Club Polygon,INACTIVE
 61,West Orange,Stonehill,US,420.0,8,Chatham / West Orange Polygon,ACTIVE
 1,Tel Aviv-Yafo,Azrieli TLV,IL,100.0,,,INACTIVE
@@ -54,6 +53,7 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 18,Jersey City,Artofnewark,US,150.0,,,INACTIVE
 134,East Hanover,Livana East Hanover,US,265.0,8,Chatham / West Orange Polygon,ACTIVE
 232,Key Biscayne,Grand Bay Tower,US,,2,The Ocean Club Polygon,ACTIVE
+15,New York,Silver Towers,US,1300.0,4,Hell's Kitchen Polygon,ACTIVE
 171,Miami,22 Skyview Apartments,US,258.0,1,Edgewater Polygon,ACTIVE
 119,New York,535 W 43rd Street,US,280.0,4,Hell's Kitchen Polygon,ACTIVE
 177,Jersey City,413 Summit,US,148.0,,,INACTIVE
