@@ -2036,7 +2036,6 @@ ApartmentId,StartDate,EndDate,PromotionType,PromotionValue
 4895,2025-04-14,2030-01-01,fixed,13
 4285,2025-04-14,2030-01-01,fixed,13
 4406,2025-04-14,2030-01-01,fixed,13
-12541,2026-09-21,2026-12-20,percentage,4
 270,2025-03-29,2030-01-01,fixed,13
 11868,2026-09-27,2026-12-26,percentage,4
 12677,2026-09-28,2026-12-27,percentage,4
@@ -2054,7 +2053,6 @@ ApartmentId,StartDate,EndDate,PromotionType,PromotionValue
 2675,2026-10-16,2027-01-14,percentage,4
 779,2026-10-16,2027-01-14,percentage,4
 1146,2026-10-19,2027-01-17,percentage,4
-12459,2026-10-20,2026-12-20,percentage,8
 12758,2026-10-26,2027-01-24,percentage,4
 1142,2026-10-26,2026-12-25,percentage,5
 12783,2026-10-28,2027-01-26,percentage,4
