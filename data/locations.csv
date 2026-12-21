@@ -41,9 +41,9 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 11,Tel Aviv-Yafo,Gindi 3,IL,300.0,,,INACTIVE
 60,Tel Aviv-Yafo,HaHehad,IL,70.0,,,INACTIVE
 95,Brooklyn,416 Kent Avenue,US,252.0,10,Williamsburg Polygon,ACTIVE
+104,Miami,Midtown 5,US,400.0,17,Midtown 5,ACTIVE
 137,Tel Aviv-Yafo,Rothschild 80,IL,14.0,,,INACTIVE
 157,Key Biscayne,Botanica at Key Colony,US,291.0,2,The Ocean Club Polygon,INACTIVE
-104,Miami,Midtown 5,US,400.0,17,Midtown 5,ACTIVE
 269,New York,20 Exchange Place,US,,9,Financial District Polygon,ACTIVE
 44,New York,330W-56th,US,274.0,4,Hell's Kitchen Polygon,ACTIVE
 232,Key Biscayne,Grand Bay Tower,US,,2,The Ocean Club Polygon,ACTIVE
