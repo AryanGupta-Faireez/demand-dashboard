@@ -97,13 +97,13 @@ Id,City,Project,Country,ApproximateNumberOfApartments,NeighborhoodId,neighbourho
 128,New York,250 E Houston,US,118.0,16,Floating NY 2,ACTIVE
 127,New York,220 East 72nd Street,US,152.0,16,Floating NY 2,ACTIVE
 96,Brooklyn,420 Kent Avenue,US,605.0,10,Williamsburg Polygon,ACTIVE
+68,Brooklyn,655 Union,US,193.0,11,Boerum Hill Polygon,ACTIVE
 123,Miami Beach,Flamingo South Beach,US,284.0,13,Miami Beach Polygon,ACTIVE
 120,Brooklyn,66 Rockwell Place,US,326.0,12,Brooklyn Heights Polygon,ACTIVE
 149,Miami,Opera Tower,US,635.0,1,Edgewater Polygon,ACTIVE
 48,New York,Olympia House,US,240.0,,,INACTIVE
 170,Key Biscayne,Towers of Key Biscayne,US,538.0,2,The Ocean Club Polygon,INACTIVE
 71,New York,Yorkville Tower 1,US,384.0,,,INACTIVE
-68,Brooklyn,655 Union,US,193.0,11,Boerum Hill Polygon,ACTIVE
 12,New York,50W34th,US,150.0,,,INACTIVE
 207,New York,561 10th Avenue,US,,4,Hell's Kitchen Polygon,ACTIVE
 412,Miami Beach,910 West Avenue,US,,13,Miami Beach Polygon,ACTIVE
